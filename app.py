@@ -2,10 +2,12 @@ import streamlit as st
 import pandas as pd
 import numpy as np
 st.set_page_config(page_title="My First Streamlit App", layout="centered")
+st.set_page_config(page_title="Probando nuevas cosas", layout="centered")
 st.title("My First Streamlit App")
 st.write("This app is built with Streamlit!")
 # Display data
 st.header("A tiny dataset")
+st.header("no tan pequeño")
 df = pd.DataFrame({
 "x": np.arange(1, 11),
 "y": np.random.randint(10, 100, size=10)
@@ -18,3 +20,4 @@ st.line_chart(df.set_index("x"))
 st.header("Your first widget")
 number = st.slider("Pick a number", min_value=0, max_value=100, value=50)
 st.write("You picked:", number)
+
